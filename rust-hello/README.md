@@ -2,6 +2,21 @@
 
 A step-by-step introduction to writing, running, testing, and growing Rust programs. Work through one step at a time; you do not need to memorize everything before moving on.
 
+
+## official resources 
+
+
+https://rust-lang.org/learn/
+
+https://doc.rust-lang.org/book/
+
+
+https://www.google.com/url?sa=t&source=web&cd=&ved=2ahUKEwjy4fLa2s2YAxVqExAIHU5QM1cQFnoECCcQAQ&url=https%3A%2F%2Fgithub.com%2Frust-lang%2Fbook&usg=AOvVaw0AN8UppnQo0rHyE_gHzyve&opi=89978449
+
+https://www.google.com/url?sa=t&source=web&cd=&ved=2ahUKEwjy4fLa2s2YAxVqExAIHU5QM1cQFnoECDgQAQ&url=https%3A%2F%2Fdoc.rust-lang.org%2Fbook%2F&usg=AOvVaw3SkEPVVs04-wpxmpnXjZaU&opi=89978449
+
+
+
 ## Before you start
 
 You will need a terminal and a text editor. Commands below work in a Linux or macOS terminal. On Windows, use PowerShell or a terminal configured for your Rust installation; the Rust commands are the same.
